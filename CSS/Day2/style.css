@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+}
+/* .box1{
+height: 300px;
+width: 300px;
+background-color: red;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: (-50%,-50%);
+}
+.box2{
+height: 300px;
+width: 300px;
+background-color: pink;
+}
+.box3{
+height: 300px;
+width: 300px;
+background-color: yellow;
+} */
+
+/* #box1{
+height: 600px;
+width: 600px;
+background-color: pink;
+position: relative;
+}
+#box2{
+height: 300px;
+width: 300px;
+background-color: red;
+position: absolute;
+left: 40%;
+} */
+
+
+.box{
+height: 400px;
+width: 400px;
+background-color: rgb(231, 115, 25);
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+}
+.box1{
+height: 40px;
+width: 40px;
+background-color: rgb(0, 255, 21);
+}
+.box2{
+height: 40px;
+width: 40px;
+background-color: rgb(0, 136, 255);
+}
+.box3{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 0, 234);
+}
+.box4{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 242, 0);
+}
+.box5{
+    flex-shrink: 0;
+height: 40px;
+width: 40px;
+background-color: rgb(0, 255, 21);
+}
+.box6{
+height: 40px;
+width: 40px;
+background-color: rgb(0, 136, 255);
+}
+.box7{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 0, 234);
+}
+.box8{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 242, 0);
+}
+.box9{
+    flex-shrink: 0;
+height: 40px;
+width: 40px;
+background-color: rgb(0, 255, 21);
+}
+.box10{
+height: 40px;
+width: 40px;
+background-color: rgb(0, 136, 255);
+}
+.box11{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 0, 234);
+}
+.box12{
+height: 40px;
+width: 40px;
+background-color: rgb(255, 242, 0);
+}
