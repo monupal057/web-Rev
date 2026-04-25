@@ -1,0 +1,84 @@
+/* Units */
+/* % = Depend on parent Diemnsion
+rem = depend on root elemnt font-size
+em = parent lement font-soze
+vh = view port of height
+w = view port of widht */
+
+/* Media Quieries  */
+
+/* .parent{
+    height: 700px;
+    width: 700px;
+    background-color: wheat;
+}
+
+@media (min-width : 600px) {
+    .parent{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+}
+}
+
+@media (max-width : 900px) {
+    .parent{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(30, 0, 255);
+}
+} */
+
+/* flex */
+
+
+/* 
+.parent{
+    height: 100%;
+    width: 400px;
+    background-color: wheat;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.child{
+    height: 300px;
+    width: 200px;
+    flex-shrink: 0;
+    background-color: blue;
+    border: 2px solid black;
+} */
+
+
+/* grid */ 
+
+.parent{
+    height: 300px;
+    width: 300px;
+    background-color: wheat;
+    display: grid;
+    grid-template-areas: 
+    "a a b"
+    "a a b"
+    "c c c"
+}
+
+.child{
+    background-color: rgb(131, 12, 21);
+   border: 2px solid black;
+   
+} 
+
+.child-a{
+grid-area: a;
+background-color: pink;
+}
+.child-b{
+grid-area: b;
+background-color: rgb(37, 14, 207);
+
+}
+.child-c{
+grid-area: c;
+background-color: rgb(25, 159, 54);
+}
